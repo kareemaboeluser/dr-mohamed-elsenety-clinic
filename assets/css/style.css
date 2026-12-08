@@ -26,7 +26,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .mast__in{display:flex;align-items:center;gap:1.4rem;height:74px}
 .mast__brand{display:flex;flex-direction:column;line-height:1.2}
 .mast__name{font-family:var(--ff-serif);font-weight:700;font-size:1.18rem}
-.mast__role{font-size:.68rem;color:var(--grey);margin-top:.1rem}
+.mast__role{font-size:.72rem;color:var(--grey);margin-top:.1rem}
 .mast__nav{display:flex;gap:1.4rem;margin-inline-start:auto}
 .mast__nav a{font-size:.86rem;color:var(--grey);padding-bottom:2px;border-bottom:1px solid transparent;transition:color .2s var(--ease),border-color .2s var(--ease)}
 .mast__nav a:hover{color:var(--ink);border-bottom-color:var(--ink)}
@@ -41,7 +41,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .margin--still{position:static}
 .margin__k{margin:0 0 .9rem;font-size:.72rem;color:var(--terra)}
 .margin__note{margin:0;font-size:.88rem;line-height:1.85;color:var(--navy);font-weight:300}
-.margin__src{margin:1rem 0 0;font-size:.66rem;line-height:1.7;color:var(--grey)}
+.margin__src{margin:1rem 0 0;font-size:.72rem;line-height:1.7;color:var(--grey)}
 
 /* voices */
 .voice{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:1rem 0;min-height:190px}
